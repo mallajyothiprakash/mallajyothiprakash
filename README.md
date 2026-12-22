@@ -1,19 +1,23 @@
 
 <div align="center">
 
+<!-- Animated Header -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,100:7B42F6&height=200&section=header&text=Jyothi%20Prakash&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
+<!-- Typing Animation -->
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7F7&center=true&vCenter=true&width=700&height=80&lines=B.Tech+Computer+Science+Student+%F0%9F%8E%93;Aspiring+Software+Developer+%F0%9F%92%BB;Learning+Programming+%F0%9F%9A%80;Exploring+Web+Development+%E2%9A%A1" alt="Typing SVG"/>
 
-<p>
+<br>
+
 <a href="https://github.com/mallajyothiprakash">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-</p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%"/>
 
 </div>
+
+<!-- About Me -->
 
 ## 👨‍💻 About Me
 
@@ -30,7 +34,9 @@
 
 ---
 
-## 🛠️ Technologies & Tools
+<!-- Tech Stack -->
+
+<h2 align="center">🛠️ Technologies & Tools</h2>
 
 <div align="center">
 
@@ -62,13 +68,15 @@
 
 ---
 
+<!-- Projects -->
+
 ## 🚀 My Project
 
 ### 🍽️ Food Munch
 
 A responsive food website built using HTML, CSS, Flexbox and Bootstrap.
 
-**Technologies used:**
+**Technologies Used:**
 - HTML
 - CSS
 - Flexbox
@@ -76,7 +84,9 @@ A responsive food website built using HTML, CSS, Flexbox and Bootstrap.
 
 ---
 
-## 📊 GitHub Statistics
+<!-- GitHub Statistics -->
+
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
 
@@ -84,21 +94,31 @@ A responsive food website built using HTML, CSS, Flexbox and Bootstrap.
 
 <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=mallajyothiprakash&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7F7&ring=00F7F7&fire=FF6B6B&currStreakLabel=00F7F7"/>
 
+<br>
+
 <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mallajyothiprakash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&text_color=FFFFFF"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+<!-- Contribution Snake -->
+
+<h2 align="center">🐍 GitHub Contribution Snake</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mallajyothiprakash/mallajyothiprakash/output/github-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mallajyothiprakash/mallajyothiprakash/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mallajyothiprakash/mallajyothiprakash/output/github-snake.svg"/>
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/mallajyothiprakash/mallajyothiprakash/output/github-snake.svg"/>
+</picture>
 
 </div>
 
 ---
+
+<!-- Footer -->
 
 <div align="center">
 
