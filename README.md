@@ -3,14 +3,6 @@
 
 <div align="center">
 
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/mallajyothiprakash?style=social">
-&nbsp;&nbsp;
-<img alt="GitHub stars" src="https://img.shields.io/github/stars/mallajyothiprakash?style=social">
-&nbsp;&nbsp;
-<img src="https://komarev.com/ghpvc/?username=mallajyothiprakash&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
-
-<br><br>
-
 <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=38C2FF&size=30&center=true&vCenter=true&height=50&width=600&lines=Computer+Science+Student;Interested+in+Software+Development;Learning+and+Building+Projects" alt="Typing SVG"/>
 
 </div>
@@ -34,8 +26,7 @@ I'm a B.Tech Computer Science student at Lovely Professional University. I'm int
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
